@@ -5,13 +5,15 @@
 
 - 🎓 **B.Tech Computer Science & Engineering**
 
-- 💻 **Aspiring Software Development Engineer | Tech Enthusiast**
+- 💻 **Aspiring Software Developer | Tech Enthusiast**
   
-- 🚀 **Chapter Moderator | Campus Ambassador | Team Member at EBC - PPSU**
+- 🚀 **Program Coodinator | AWS SBG at PPSU **
+
+- ** Chapters Moderator | HackwithIndia **
 
 - 📫 How to reach me **aakritsingh7676@gmail.com**
 
-- [Resume](https://github.com/aakritsingh/aakritsingh/blob/main/Aakrit_Singh_Resume_.pdf)
+- [Resume](https://github.com/aakritsingh/aakritsingh/blob/main/Aakrit_Singh_Resume.pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
