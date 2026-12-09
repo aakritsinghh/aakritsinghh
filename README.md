@@ -7,9 +7,9 @@
 
 - 💻 **Aspiring Software Developer | Tech Enthusiast**
   
-- 🚀 **Program Coodinator | AWS SBG at PPSU **
+- 🚀 **Program Coodinator | AWS SBG at PPSU**
 
-- ** Chapters Moderator | HackwithIndia **
+- **Chapters Moderator | HackwithIndia**
 
 - 📫 How to reach me **aakritsingh7676@gmail.com**
 
